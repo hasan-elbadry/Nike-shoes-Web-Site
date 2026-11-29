@@ -1,3 +1,14 @@
-# Nike Shoes
-is an online store where you can buy a wide range of Nike footwear.
-Our website is designed with stunning animations and a user-friendly interface to make your shopping experience enjoyable.
+# Nike Shoes — Landing Page
+
+A static product landing page for Nike shoes, with animated sections and a product gallery.
+
+**Stack:** HTML · CSS · JavaScript
+
+## What's inside
+
+- Hero section with animation
+- Product grid with images
+- Contact and social sections
+- `app.js` for the interactive parts
+
+Open `index.html` in a browser to view it.
